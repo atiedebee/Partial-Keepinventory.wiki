@@ -1,4 +1,3 @@
-# Roadmap
 The development roadmap. What features are expected when. These goals may change as the project evolves.
 
 ## 0.2.0
